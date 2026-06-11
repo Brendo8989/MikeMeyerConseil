@@ -1,0 +1,2050 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mike Meyer — Conférencier, Auteur & Expert Diversité · Handicap</title>
+<meta name="description" content="Mike Meyer — L'expertise au service de l'inclusion et de la résilience. Conférencier, auteur et expert diversité & handicap. 10+ ans d'expérience RH, éducation spécialisée et handicaps invisibles." />
+<meta name="theme-color" content="#1A237E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --ink: #1A237E;            /* Bleu Nuit */
+    --ink-soft: #283593;       /* Bleu Nuit éclairci */
+    --ink-deep: #0F174F;       /* Bleu Nuit profond */
+    --cream: #F5F5F5;          /* Blanc Cassé */
+    --cream-warm: #FAFAFA;     /* Blanc cassé plus clair */
+    --gold: #D4AF37;           /* Or Kintsugi */
+    --gold-light: #E5C558;     /* Or lumière */
+    --anthracite: #333333;     /* Gris Anthracite */
+    --muted: #6B7280;
+    --line: rgba(26, 35, 126, 0.12);
+    --serif: 'Playfair Display', Georgia, serif;
+    --sans: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--sans);
+    font-weight: 400;
+    color: var(--anthracite);
+    background: var(--cream);
+    line-height: 1.7;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--serif);
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+    color: var(--ink);
+  }
+
+  a { color: inherit; text-decoration: none; }
+
+  /* Accessibility: skip link */
+  .skip-link {
+    position: absolute;
+    top: -60px;
+    left: 16px;
+    background: var(--gold);
+    color: var(--ink);
+    padding: 12px 20px;
+    border-radius: 4px;
+    font-weight: 600;
+    z-index: 1000;
+    transition: top .2s ease;
+  }
+  .skip-link:focus { top: 16px; outline: 2px solid var(--ink); outline-offset: 2px; }
+
+  /* Focus visible for all interactive */
+  a:focus-visible, button:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    backdrop-filter: saturate(180%) blur(14px);
+    -webkit-backdrop-filter: saturate(180%) blur(14px);
+    background: rgba(245, 240, 232, 0.78);
+    border-bottom: 1px solid rgba(14, 31, 58, 0.06);
+    transition: all .3s ease;
+  }
+  .nav-inner {
+    max-width: 1200px; margin: 0 auto;
+    padding: 18px 32px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--ink);
+    line-height: 1;
+  }
+  .brand-mark { height: 38px; width: auto; display: block; }
+  .brand-text {
+    font-family: var(--serif);
+    font-size: 19px;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    display: flex;
+    flex-direction: column;
+  }
+  .brand-main { font-style: italic; }
+  .brand-main span { color: var(--gold); font-style: normal; font-weight: 700; }
+  .brand-sub {
+    font-family: var(--sans);
+    font-size: 9px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-top: 4px;
+    font-weight: 600;
+  }
+  @media (max-width: 520px) {
+    .brand-text { display: none; }
+  }
+  .nav-links { display: flex; gap: 36px; }
+  .nav-links a {
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    transition: color .2s;
+    position: relative;
+  }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-cta {
+    background: var(--ink);
+    color: var(--cream) !important;
+    padding: 10px 20px;
+    border-radius: 100px;
+    text-transform: none !important;
+    letter-spacing: 0 !important;
+    font-size: 13px !important;
+  }
+  .nav-cta:hover { background: var(--gold) !important; color: var(--ink) !important; }
+
+  @media (max-width: 820px) {
+    .nav-links a:not(.nav-cta) { display: none; }
+    .nav-inner { padding: 14px 20px; }
+  }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    background: var(--ink);
+    color: var(--cream);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    padding: 120px 32px 80px;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 60% 50% at 80% 20%, rgba(212, 175, 55, 0.18), transparent 60%),
+      radial-gradient(ellipse 70% 60% at 10% 90%, rgba(212, 175, 55, 0.08), transparent 70%);
+    pointer-events: none;
+  }
+  /* Kintsugi gold veins — subtle decorative SVG */
+  .kintsugi {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.5;
+    z-index: 1;
+  }
+  .kintsugi svg { width: 100%; height: 100%; }
+  .hero-grid {
+    max-width: 1200px; margin: 0 auto;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 80px;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+  }
+  .hero-eyebrow {
+    font-size: 15px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 28px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .hero-eyebrow::before {
+    content: '';
+    width: 40px; height: 1px;
+    background: var(--gold);
+  }
+  .hero h1 {
+    font-size: clamp(3rem, 7vw, 5.8rem);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    margin-bottom: 28px;
+    color: var(--gold);
+  }
+  .hero h1 .accent {
+    font-style: normal;
+    color: var(--gold);
+    font-weight: 500;
+  }
+  .hero-tagline {
+    font-family: var(--serif);
+    font-size: clamp(1.1rem, 1.6vw, 1.35rem);
+    color: var(--gold);
+    font-weight: 500;
+    margin-bottom: 28px;
+    font-style: italic;
+    max-width: 560px;
+  }
+  .hero-tagline em { font-style: italic; }
+  .hero-subtitle {
+    font-size: clamp(1.02rem, 1.35vw, 1.15rem);
+    line-height: 1.75;
+    color: rgba(245, 245, 245, 0.82);
+    margin-bottom: 36px;
+    max-width: 580px;
+    font-weight: 300;
+  }
+  .hero-actions { display: flex; gap: 16px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 16px 32px;
+    border-radius: 100px;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    transition: all .25s ease;
+    cursor: pointer;
+    border: none;
+  }
+  .btn-primary {
+    background: var(--gold);
+    color: var(--ink);
+  }
+  .btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); }
+  .btn-ghost {
+    background: transparent;
+    color: var(--cream);
+    border: 1px solid rgba(245, 240, 232, 0.3);
+  }
+  .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+
+  /* Hero portrait card */
+  .hero-portrait {
+    position: relative;
+    padding: 20px;
+  }
+  .hero-portrait::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 80px; height: 80px;
+    border-top: 2px solid var(--gold);
+    border-left: 2px solid var(--gold);
+  }
+  .hero-portrait-img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    filter: grayscale(15%) contrast(1.02);
+    box-shadow: 0 30px 80px -20px rgba(0, 0, 0, 0.6);
+    display: block;
+  }
+  .hero-stat-floating {
+    position: absolute;
+    right: -14px;
+    bottom: -14px;
+    background: var(--ink);
+    border: 1px solid var(--gold);
+    padding: 12px 16px;
+    text-align: center;
+    min-width: 108px;
+    box-shadow: 0 16px 32px -15px rgba(0,0,0,0.5);
+  }
+  .hero-stat-floating .num {
+    font-family: var(--serif);
+    font-size: 2rem;
+    line-height: 1;
+    color: var(--gold);
+    font-weight: 500;
+    display: block;
+  }
+  .hero-stat-floating .label {
+    font-size: 8.5px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(245, 240, 232, 0.7);
+    margin-top: 5px;
+  }
+  @media (max-width: 900px) {
+    .hero-portrait { max-width: 380px; margin: 0 auto; }
+    .hero-stat-floating { right: 0; }
+  }
+
+  .hero-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .hero-tag {
+    font-size: 11px;
+    padding: 6px 12px;
+    border-radius: 100px;
+    background: rgba(201, 163, 90, 0.15);
+    color: var(--gold-light);
+    letter-spacing: 0.03em;
+    border: 1px solid rgba(201, 163, 90, 0.25);
+  }
+
+  @media (max-width: 900px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 48px; }
+    .hero { padding: 110px 24px 60px; }
+  }
+
+  /* SECTIONS */
+  section { padding: 120px 32px; position: relative; }
+  .container { max-width: 1200px; margin: 0 auto; }
+
+  .eyebrow {
+    font-size: 15px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 600;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .eyebrow::before {
+    content: '';
+    width: 32px; height: 1px;
+    background: var(--gold);
+  }
+
+  .section-title {
+    font-size: clamp(2.2rem, 4vw, 3.4rem);
+    font-weight: 500;
+    margin-bottom: 28px;
+    max-width: 820px;
+  }
+  .section-title em {
+    color: var(--gold);
+    font-style: italic;
+    font-weight: 400;
+  }
+  .section-intro {
+    font-size: 1.1rem;
+    line-height: 1.75;
+    color: var(--ink-soft);
+    max-width: 720px;
+    font-weight: 300;
+  }
+
+  /* ABOUT */
+  .about {
+    background: var(--cream);
+  }
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    margin-top: 60px;
+    align-items: start;
+  }
+  .about-text p {
+    font-size: 1.08rem;
+    line-height: 1.8;
+    color: var(--ink-soft);
+    margin-bottom: 22px;
+    font-weight: 400;
+  }
+  .about-text p.lead {
+    font-family: var(--serif);
+    font-size: 1.55rem;
+    line-height: 1.5;
+    color: var(--ink);
+    font-style: italic;
+    border-left: 3px solid var(--gold);
+    padding-left: 24px;
+    margin-bottom: 32px;
+  }
+  .about-photo {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    filter: grayscale(100%) contrast(1.05);
+    margin-bottom: 24px;
+    border-radius: 2px;
+    transition: filter .5s ease;
+  }
+  .about-photo:hover { filter: grayscale(0%); }
+  .about-aside {
+    background: var(--ink);
+    color: var(--cream);
+    padding: 40px 36px;
+    border-radius: 4px;
+  }
+  .about-aside h4 {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: var(--gold);
+    margin-bottom: 20px;
+    font-family: var(--sans);
+    font-weight: 600;
+  }
+  .fact { padding: 18px 0; border-bottom: 1px solid rgba(245, 240, 232, 0.12); }
+  .fact:last-child { border-bottom: none; }
+  .fact-label { font-size: 12px; color: rgba(245,240,232,0.6); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 6px; }
+  .fact-value { font-size: 15px; line-height: 1.5; font-weight: 300; }
+
+  @media (max-width: 900px) {
+    .about-grid { grid-template-columns: 1fr; gap: 40px; }
+    section { padding: 80px 24px; }
+  }
+
+  /* RESILIENCE */
+  .resilience {
+    background: var(--ink);
+    color: var(--cream);
+  }
+  .resilience .eyebrow { color: var(--gold-light); }
+  .resilience .section-intro { color: rgba(245, 240, 232, 0.75); }
+  .resilience-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    margin-top: 80px;
+  }
+  .res-card {
+    padding: 40px 32px;
+    border: 1px solid rgba(245, 240, 232, 0.12);
+    border-radius: 4px;
+    transition: all .3s ease;
+    position: relative;
+  }
+  .res-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-4px);
+    background: rgba(201, 163, 90, 0.04);
+  }
+  .res-num {
+    font-family: var(--serif);
+    font-size: 2.5rem;
+    color: var(--gold);
+    font-style: italic;
+    margin-bottom: 24px;
+    display: block;
+  }
+  .res-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+    color: var(--cream);
+  }
+  .res-card p {
+    font-size: 0.95rem;
+    color: rgba(245, 240, 232, 0.7);
+    line-height: 1.7;
+    font-weight: 300;
+  }
+
+  .pull-quote {
+    margin-top: 100px;
+    padding: 60px 40px;
+    border-top: 1px solid rgba(245, 240, 232, 0.15);
+    border-bottom: 1px solid rgba(245, 240, 232, 0.15);
+    text-align: center;
+  }
+  .pull-quote .number {
+    font-family: var(--serif);
+    font-size: clamp(5rem, 12vw, 9rem);
+    color: var(--gold);
+    line-height: 1;
+    font-weight: 500;
+    margin-bottom: 20px;
+  }
+  .pull-quote p {
+    font-family: var(--serif);
+    font-size: clamp(1.3rem, 2.5vw, 2rem);
+    font-style: italic;
+    color: var(--cream);
+    max-width: 720px;
+    margin: 0 auto 16px;
+    line-height: 1.4;
+  }
+  .pull-quote cite {
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(245, 240, 232, 0.55);
+    font-style: normal;
+  }
+
+  @media (max-width: 820px) {
+    .resilience-grid { grid-template-columns: 1fr; gap: 20px; margin-top: 50px; }
+  }
+
+  /* BOOK */
+  .book { background: var(--cream-warm); }
+  .book-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 80px;
+    align-items: center;
+    margin-top: 40px;
+  }
+  .book-visual {
+    aspect-ratio: 3 / 4;
+    background: linear-gradient(145deg, var(--ink) 0%, var(--ink-soft) 100%);
+    border-radius: 2px;
+    position: relative;
+    box-shadow: 0 40px 80px -30px rgba(14, 31, 58, 0.4), 0 20px 30px -20px rgba(14, 31, 58, 0.25);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 40px 40px 56px;
+    color: var(--cream);
+  }
+  .book-visual::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    width: 8px;
+    background: linear-gradient(to right, rgba(0,0,0,0.3), transparent);
+  }
+  .book-visual::after {
+    content: '';
+    position: absolute;
+    inset: 24px;
+    border: 1px solid rgba(201, 163, 90, 0.4);
+    pointer-events: none;
+  }
+  .book-visual-top {
+    font-family: var(--serif);
+    font-size: 0.85rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold);
+    position: relative;
+    z-index: 1;
+  }
+  .book-visual-title {
+    font-family: var(--serif);
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    font-style: italic;
+    line-height: 1.1;
+    color: var(--cream);
+    position: relative;
+    z-index: 1;
+    margin-top: -20px;
+  }
+  .book-visual-title em {
+    display: block;
+    color: var(--gold);
+    font-style: normal;
+    font-size: 0.5em;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-top: 28px;
+    font-family: var(--sans);
+    font-weight: 500;
+  }
+  .book-visual-bottom {
+    font-size: 0.85rem;
+    color: rgba(245, 240, 232, 0.6);
+    position: relative;
+    z-index: 1;
+    letter-spacing: 0.1em;
+  }
+  .book-objectives {
+    list-style: none;
+    margin-top: 36px;
+  }
+  .book-objectives li {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--line);
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    font-size: 1.02rem;
+    line-height: 1.6;
+    color: var(--ink-soft);
+  }
+  .book-objectives li:last-child { border-bottom: none; }
+  .book-objectives .num {
+    font-family: var(--serif);
+    font-size: 1.4rem;
+    color: var(--gold);
+    font-weight: 600;
+    flex-shrink: 0;
+    min-width: 36px;
+  }
+  .badge-status {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: rgba(201, 163, 90, 0.15);
+    color: #8a6f35;
+    padding: 8px 16px;
+    border-radius: 100px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  .badge-status::before {
+    content: '';
+    width: 6px; height: 6px;
+    background: var(--gold);
+    border-radius: 50%;
+    box-shadow: 0 0 0 4px rgba(201, 163, 90, 0.25);
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+  }
+
+  @media (max-width: 900px) {
+    .book-grid { grid-template-columns: 1fr; gap: 48px; }
+    .book-visual { max-width: 340px; }
+  }
+
+  /* THEMES */
+  .themes { background: var(--cream); }
+  .themes-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 60px;
+  }
+  .theme-card {
+    background: white;
+    padding: 44px 36px;
+    border-radius: 4px;
+    border: 1px solid var(--line);
+    transition: all .3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+  .theme-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: var(--gold);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform .4s ease;
+  }
+  .theme-card:hover::before { transform: scaleX(1); }
+  .theme-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 30px 60px -30px rgba(14, 31, 58, 0.15);
+    border-color: transparent;
+  }
+  .theme-num {
+    font-family: var(--serif);
+    font-size: 0.9rem;
+    letter-spacing: 0.2em;
+    color: var(--gold);
+    margin-bottom: 18px;
+    font-weight: 500;
+  }
+  .theme-card h3 {
+    font-size: 1.6rem;
+    margin-bottom: 18px;
+    color: var(--ink);
+  }
+  .theme-card p {
+    font-size: 0.97rem;
+    line-height: 1.7;
+    color: var(--ink-soft);
+    font-weight: 400;
+  }
+
+  @media (max-width: 900px) {
+    .themes-grid { grid-template-columns: 1fr; }
+  }
+
+  /* EXPERTISE */
+  .expertise { background: var(--ink); color: var(--cream); }
+  .expertise .eyebrow { color: var(--gold-light); }
+  .expertise .section-intro { color: rgba(245, 240, 232, 0.75); }
+
+  .missions-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+  .missions-list li {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: rgba(245, 240, 232, 0.85);
+    padding-left: 24px;
+    position: relative;
+    font-weight: 300;
+  }
+  .missions-list li::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 10px;
+    width: 14px; height: 1px;
+    background: var(--gold);
+  }
+
+  .timeline {
+    margin-top: 60px;
+  }
+  .timeline-items {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2px;
+    background: rgba(245, 245, 245, 0.1);
+  }
+  .timeline-item {
+    background: var(--ink);
+    padding: 28px 32px;
+    transition: background .25s;
+  }
+  .timeline-item:hover { background: var(--ink-soft); }
+  .timeline-item--featured {
+    grid-column: 1 / -1;
+    border-left: 3px solid var(--gold);
+    background: rgba(212, 175, 55, 0.06);
+  }
+  .timeline-item--featured:hover { background: rgba(212, 175, 55, 0.10); }
+  .timeline-period {
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+  .timeline-item .org {
+    font-family: var(--serif);
+    font-size: 1.3rem;
+    color: var(--cream);
+    margin-bottom: 4px;
+    font-weight: 500;
+  }
+  .timeline-item--featured .org { font-size: 1.55rem; }
+  .timeline-item .role {
+    font-size: 0.9rem;
+    color: rgba(245, 245, 245, 0.65);
+    font-weight: 300;
+  }
+  .timeline-item .missions-list {
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .timeline-item .missions-list li {
+    font-size: 0.88rem;
+    color: rgba(245, 245, 245, 0.75);
+    padding: 6px 0 6px 20px;
+    border-bottom: none;
+  }
+  .timeline-item .missions-list li::before {
+    width: 10px;
+    top: 14px;
+  }
+
+  @media (max-width: 820px) {
+    .missions-list, .timeline-items { grid-template-columns: 1fr; }
+  }
+
+  /* CREDENTIALS */
+  .credentials { background: var(--cream); }
+  .creds-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+    margin-top: 60px;
+  }
+  .cred {
+    background: white;
+    padding: 32px 24px;
+    border-radius: 4px;
+    border: 1px solid var(--line);
+    transition: all .25s;
+  }
+  .cred:hover {
+    border-color: var(--gold);
+    transform: translateY(-3px);
+  }
+  .cred-dot {
+    width: 28px;
+    height: 1px;
+    background: var(--gold);
+    margin-bottom: 20px;
+  }
+  .cred h4 {
+    font-family: var(--serif);
+    font-size: 1.15rem;
+    margin-bottom: 8px;
+    color: var(--ink);
+    line-height: 1.3;
+  }
+  .cred p {
+    font-size: 0.82rem;
+    color: var(--muted);
+    line-height: 1.55;
+  }
+
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+    margin-top: 80px;
+    padding-top: 60px;
+    border-top: 1px solid var(--line);
+  }
+  .skill-block h4 {
+    font-family: var(--sans);
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 600;
+    margin-bottom: 16px;
+  }
+  .skill-block p {
+    font-size: 0.95rem;
+    color: var(--ink-soft);
+    line-height: 1.6;
+  }
+
+  @media (max-width: 900px) {
+    .creds-grid { grid-template-columns: repeat(2, 1fr); }
+    .skills-grid { grid-template-columns: 1fr 1fr; gap: 24px; }
+  }
+  @media (max-width: 560px) {
+    .creds-grid { grid-template-columns: 1fr; }
+    .skills-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ARTIST */
+  .artist {
+    background: var(--cream-warm);
+    position: relative;
+  }
+  .artist-header {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: end;
+  }
+  .artist-header p {
+    font-size: 1.05rem;
+    line-height: 1.75;
+    color: var(--ink-soft);
+    max-width: 500px;
+  }
+  .artist-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 60px;
+  }
+  .art-card {
+    padding: 56px 40px;
+    background: white;
+    border: 1px solid var(--line);
+    text-align: center;
+    transition: all .3s ease;
+    position: relative;
+  }
+  .art-card:hover {
+    background: var(--ink);
+    color: var(--cream);
+    transform: translateY(-4px);
+  }
+  .art-card:hover h3, .art-card:hover p { color: var(--cream); }
+  .art-card:hover .art-icon { color: var(--gold); }
+  .art-icon {
+    font-family: var(--serif);
+    font-size: 2.8rem;
+    font-style: italic;
+    color: var(--gold);
+    margin-bottom: 20px;
+    transition: color .3s;
+  }
+  .art-card h3 {
+    font-size: 1.45rem;
+    margin-bottom: 10px;
+    color: var(--ink);
+    transition: color .3s;
+  }
+  .art-card p {
+    font-size: 0.92rem;
+    color: var(--muted);
+    line-height: 1.6;
+    transition: color .3s;
+  }
+
+  @media (max-width: 900px) {
+    .artist-header { grid-template-columns: 1fr; gap: 32px; }
+    .artist-grid { grid-template-columns: 1fr; }
+  }
+
+  /* VALUES */
+  .values {
+    background: var(--cream-warm);
+    border-top: 1px solid var(--line);
+  }
+  .values-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2px;
+    margin-top: 60px;
+    background: var(--line);
+  }
+  .value-card {
+    background: var(--cream);
+    padding: 48px 32px;
+    text-align: center;
+    transition: background .3s;
+    position: relative;
+  }
+  .value-card:hover { background: white; }
+  .value-roman {
+    font-family: var(--serif);
+    font-size: 0.95rem;
+    color: var(--gold);
+    letter-spacing: 0.15em;
+    margin-bottom: 20px;
+    font-weight: 500;
+  }
+  .value-card h3 {
+    font-size: 1.45rem;
+    margin-bottom: 14px;
+    color: var(--ink);
+  }
+  .value-card p {
+    font-size: 0.92rem;
+    color: var(--anthracite);
+    line-height: 1.65;
+  }
+  @media (max-width: 820px) {
+    .values-grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 500px) {
+    .values-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ENGAGEMENTS */
+  .engagements { background: var(--cream); }
+  .eng-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    margin-top: 60px;
+  }
+  .eng-card {
+    border-left: 2px solid var(--gold);
+    padding: 12px 0 12px 28px;
+  }
+  .eng-card h3 {
+    font-size: 1.35rem;
+    margin-bottom: 12px;
+    color: var(--ink);
+  }
+  .eng-card p {
+    font-size: 0.97rem;
+    line-height: 1.7;
+    color: var(--ink-soft);
+    font-weight: 400;
+  }
+
+  @media (max-width: 820px) {
+    .eng-grid { grid-template-columns: 1fr; }
+  }
+
+  /* INTERVENTION ANATOMY */
+  .anatomy {
+    background: var(--cream-warm);
+    border-top: 1px solid var(--line);
+  }
+  .anatomy-signature {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 16px;
+    background: var(--ink);
+    color: var(--gold);
+    border-radius: 100px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+  }
+  .anatomy-signature::before {
+    content: '';
+    width: 6px; height: 6px;
+    background: var(--gold);
+    border-radius: 50%;
+  }
+  .anatomy-lead {
+    font-family: var(--serif);
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    line-height: 1.3;
+    max-width: 780px;
+    margin-bottom: 60px;
+    color: var(--ink);
+    font-weight: 500;
+  }
+  .anatomy-lead em { color: var(--gold); font-style: italic; }
+  .anatomy-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 60px;
+    align-items: start;
+  }
+  .timeline-intervention {
+    list-style: none;
+    border-left: 2px solid var(--gold);
+    padding-left: 32px;
+    position: relative;
+  }
+  .timeline-intervention li {
+    position: relative;
+    padding-bottom: 36px;
+  }
+  .timeline-intervention li:last-child { padding-bottom: 0; }
+  .timeline-intervention li::before {
+    content: '';
+    position: absolute;
+    left: -40px;
+    top: 8px;
+    width: 14px; height: 14px;
+    background: var(--gold);
+    border-radius: 50%;
+    border: 3px solid var(--cream-warm);
+    box-shadow: 0 0 0 1px var(--gold);
+  }
+  .timeline-intervention .time {
+    font-family: var(--sans);
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+  .timeline-intervention h4 {
+    font-family: var(--serif);
+    font-size: 1.3rem;
+    margin-bottom: 8px;
+    color: var(--ink);
+  }
+  .timeline-intervention p {
+    font-size: 0.95rem;
+    color: var(--anthracite);
+    line-height: 1.65;
+  }
+
+  .promise-card {
+    background: var(--ink);
+    color: var(--cream);
+    padding: 44px 36px;
+    border-radius: 4px;
+    position: sticky;
+    top: 100px;
+  }
+  .promise-card h4 {
+    font-family: var(--sans);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.25em;
+    color: var(--gold);
+    margin-bottom: 20px;
+    font-weight: 700;
+  }
+  .promise-card h3 {
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+    color: var(--cream);
+    line-height: 1.3;
+  }
+  .promise-card h3 em { color: var(--gold); font-style: italic; }
+  .promise-card ul {
+    list-style: none;
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(245, 245, 245, 0.15);
+  }
+  .promise-card li {
+    padding: 10px 0 10px 24px;
+    font-size: 0.95rem;
+    color: rgba(245, 245, 245, 0.9);
+    position: relative;
+    font-weight: 300;
+    line-height: 1.6;
+  }
+  .promise-card li::before {
+    content: '◆';
+    position: absolute;
+    left: 0; top: 10px;
+    color: var(--gold);
+    font-size: 0.6rem;
+  }
+
+  @media (max-width: 900px) {
+    .anatomy-grid { grid-template-columns: 1fr; gap: 40px; }
+    .promise-card { position: static; }
+  }
+
+  /* INVITE / CTA */
+  .invite {
+    background: var(--ink);
+    color: var(--cream);
+    position: relative;
+    overflow: hidden;
+  }
+  .invite::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(circle at 10% 20%, rgba(201, 163, 90, 0.12), transparent 50%),
+      radial-gradient(circle at 90% 80%, rgba(184, 80, 66, 0.08), transparent 50%);
+  }
+  .invite .eyebrow { color: var(--gold-light); }
+  .invite .container { position: relative; z-index: 1; }
+  .invite .section-title { color: var(--cream); }
+  .invite .section-intro { color: rgba(245, 240, 232, 0.75); }
+  .formats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 60px;
+  }
+  .format {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(245, 240, 232, 0.15);
+    padding: 32px 24px;
+    border-radius: 4px;
+    transition: all .25s;
+  }
+  .format:hover {
+    background: rgba(201, 163, 90, 0.08);
+    border-color: var(--gold);
+    transform: translateY(-3px);
+  }
+  .format-label {
+    font-size: 0.7rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 14px;
+    font-weight: 600;
+  }
+  .format h3 {
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+    color: var(--cream);
+  }
+  .format p {
+    font-size: 0.85rem;
+    color: rgba(245, 240, 232, 0.65);
+    line-height: 1.5;
+    font-weight: 300;
+  }
+  .contact-box {
+    margin-top: 80px;
+    padding: 56px;
+    background: linear-gradient(145deg, rgba(201, 163, 90, 0.1), rgba(201, 163, 90, 0.02));
+    border: 1px solid rgba(201, 163, 90, 0.3);
+    border-radius: 4px;
+    text-align: center;
+  }
+  .contact-box h3 {
+    font-size: clamp(1.6rem, 3vw, 2.3rem);
+    margin-bottom: 16px;
+    color: var(--cream);
+  }
+  .contact-box p {
+    color: rgba(245, 245, 245, 0.75);
+    margin-bottom: 36px;
+    max-width: 560px;
+    margin-left: auto; margin-right: auto;
+    line-height: 1.7;
+  }
+
+  /* CONTACT FORM */
+  .contact-form {
+    max-width: 720px;
+    margin: 0 auto;
+    text-align: left;
+  }
+  .hidden-field { display: none; }
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+  }
+  .form-field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+  }
+  .form-row .form-field { margin-bottom: 0; }
+  .form-field label {
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+  .form-field label span { color: var(--gold); }
+  .form-field input,
+  .form-field select,
+  .form-field textarea {
+    background: rgba(245, 245, 245, 0.04);
+    border: 1px solid rgba(245, 245, 245, 0.2);
+    color: var(--cream);
+    padding: 14px 16px;
+    font-family: var(--sans);
+    font-size: 15px;
+    border-radius: 2px;
+    transition: border-color .2s, background .2s;
+  }
+  .form-field input::placeholder,
+  .form-field textarea::placeholder { color: rgba(245, 245, 245, 0.4); }
+  .form-field input:focus,
+  .form-field select:focus,
+  .form-field textarea:focus {
+    outline: none;
+    border-color: var(--gold);
+    background: rgba(212, 175, 55, 0.06);
+  }
+  .form-field select {
+    appearance: none;
+    -webkit-appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23D4AF37' d='M6 8L0 0h12z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+    padding-right: 40px;
+  }
+  .form-field select option { background: var(--ink); color: var(--cream); }
+  .form-field textarea { resize: vertical; min-height: 120px; }
+  .form-actions {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 30px;
+  }
+  .form-actions .btn { cursor: pointer; }
+
+  @media (max-width: 600px) {
+    .form-row { grid-template-columns: 1fr; gap: 0; }
+    .form-row .form-field { margin-bottom: 20px; }
+  }
+
+  @media (max-width: 900px) {
+    .formats-grid { grid-template-columns: repeat(2, 1fr); }
+    .contact-box { padding: 36px 24px; }
+  }
+  @media (max-width: 500px) {
+    .formats-grid { grid-template-columns: 1fr; }
+  }
+
+  /* FINAL QUOTE */
+  .final-quote {
+    background: var(--cream);
+    padding: 140px 32px;
+    text-align: center;
+  }
+  .final-quote blockquote {
+    font-family: var(--serif);
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    font-style: italic;
+    color: var(--ink);
+    max-width: 900px;
+    margin: 0 auto 40px;
+    line-height: 1.35;
+    font-weight: 400;
+    position: relative;
+  }
+  .final-quote blockquote::before {
+    content: '"';
+    font-size: 5rem;
+    color: var(--gold);
+    display: block;
+    line-height: 0.5;
+    margin-bottom: 20px;
+    font-weight: 600;
+  }
+  .final-quote blockquote em {
+    color: var(--gold);
+    font-weight: 500;
+  }
+  .final-quote .signature {
+    display: inline-flex;
+    flex-direction: column;
+    gap: 4px;
+    align-items: center;
+  }
+  .final-quote .signature .name {
+    font-family: var(--serif);
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .final-quote .signature .name em { color: var(--gold); font-style: italic; }
+  .final-quote .signature .title {
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  /* FOOTER */
+  footer {
+    background: var(--ink);
+    color: rgba(245, 240, 232, 0.6);
+    padding: 60px 32px 40px;
+    border-top: 1px solid rgba(245, 240, 232, 0.1);
+  }
+  .footer-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-family: var(--serif);
+    font-size: 1.25rem;
+    color: var(--cream);
+    font-weight: 500;
+  }
+  .footer-logo { height: 44px; width: auto; }
+  .footer-brand span em { color: var(--gold); font-style: italic; font-weight: 600; }
+  .footer-inner p { font-size: 13px; }
+  .footer-inner a { color: var(--gold-light); transition: color .2s; }
+  .footer-inner a:hover { color: var(--gold); }
+
+  /* reveal animations */
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity .8s ease, transform .8s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; animation: none !important; }
+    .reveal { opacity: 1; transform: none; }
+  }
+
+  /* ===== OPTIMISATION MOBILE ===== */
+  /* Évite tout défilement horizontal indésirable */
+  html, body { overflow-x: hidden; max-width: 100%; }
+  img, svg { max-width: 100%; }
+
+  @media (max-width: 600px) {
+    body { font-size: 15px; }
+    section { padding: 64px 20px; }
+
+    /* HERO plus compact */
+    .hero { padding: 96px 20px 56px; }
+    .hero h1 { font-size: clamp(2.4rem, 11vw, 3.4rem); margin-bottom: 22px; }
+    .hero-eyebrow { margin-bottom: 22px; font-size: 13px; letter-spacing: 0.18em; }
+    .hero-tagline { font-size: 1.08rem; margin-bottom: 22px; }
+    .hero-subtitle { font-size: 1rem; margin-bottom: 28px; }
+    .hero-portrait { padding: 14px; max-width: 320px; }
+    .hero-portrait::before { width: 56px; height: 56px; }
+    /* Le cadre années reste petit et sous la photo, sans la masquer */
+    .hero-stat-floating { right: 4px; bottom: -10px; min-width: 96px; padding: 10px 14px; }
+    .hero-stat-floating .num { font-size: 1.7rem; }
+
+    /* Boutons pleine largeur, plus faciles à toucher */
+    .hero-actions { flex-direction: column; }
+    .hero-actions .btn { width: 100%; justify-content: center; }
+
+    /* Titres de section ajustés */
+    .section-title { font-size: clamp(1.9rem, 7vw, 2.4rem); }
+    .section-intro { font-size: 1rem; }
+    .eyebrow { font-size: 13px; letter-spacing: 0.18em; }
+
+    /* Citation chiffre plus raisonnable */
+    .pull-quote { padding: 40px 20px; margin-top: 60px; }
+    .pull-quote .number { font-size: clamp(3.5rem, 18vw, 6rem); }
+
+    /* Carte livre lisible */
+    .book-visual { max-width: 100%; padding: 32px 28px 44px; }
+
+    /* Espace timeline intervention */
+    .timeline-intervention { padding-left: 26px; }
+    .timeline-intervention li::before { left: -33px; }
+
+    /* Citation finale */
+    .final-quote { padding: 90px 20px; }
+
+    /* Footer empilé */
+    .footer-inner { flex-direction: column; align-items: flex-start; gap: 16px; }
+  }
+
+  @media (max-width: 380px) {
+    .hero h1 { font-size: 2.1rem; }
+    .nav-inner { padding: 12px 16px; }
+    .hero-stat-floating { min-width: 88px; padding: 9px 12px; }
+    .hero-stat-floating .num { font-size: 1.5rem; }
+    .hero-stat-floating .label { font-size: 8px; }
+  }
+</style>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Aller au contenu</a>
+
+<nav role="navigation" aria-label="Navigation principale">
+  <div class="nav-inner">
+    <a href="#top" class="brand" aria-label="Mike Meyer, retour en haut">
+      <img src="logo.svg" alt="" class="brand-mark" aria-hidden="true" />
+      <span class="brand-text">
+        <span class="brand-main">Mike <span>Meyer</span></span>
+        <span class="brand-sub">Conférencier · Auteur · Expert</span>
+      </span>
+    </a>
+    <div class="nav-links">
+      <a href="#about">Portrait</a>
+      <a href="#themes">Thématiques</a>
+      <a href="#intervention">Intervention</a>
+      <a href="#book">Livre</a>
+      <a href="contact.html" class="nav-cta">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top" role="banner">
+  <!-- Kintsugi: veines d'or décoratives, évoquent la brisure réparée -->
+  <div class="kintsugi" aria-hidden="true">
+    <svg viewBox="0 0 1200 800" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="goldVein" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#D4AF37" stop-opacity="0"/>
+          <stop offset="50%" stop-color="#E5C558" stop-opacity="0.9"/>
+          <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+      <path d="M -50,120 Q 200,180 380,90 T 780,240 Q 950,300 1250,210" stroke="url(#goldVein)" stroke-width="1.2" fill="none" opacity="0.55"/>
+      <path d="M -50,620 Q 180,540 420,680 T 820,580 Q 1000,520 1250,640" stroke="url(#goldVein)" stroke-width="0.8" fill="none" opacity="0.35"/>
+      <path d="M 600,-20 Q 520,200 680,380 T 560,760" stroke="url(#goldVein)" stroke-width="0.6" fill="none" opacity="0.4"/>
+    </svg>
+  </div>
+
+  <div class="hero-grid">
+    <div>
+      <div class="hero-eyebrow">Conférencier · Auteur · Expert</div>
+      <h1>
+        Transformer la brisure<br />
+        en <span class="accent">force.</span>
+      </h1>
+      <p class="hero-tagline"><em>L'expertise au service de l'inclusion et de la résilience.</em></p>
+      <p class="hero-subtitle">
+        Mike Meyer — Ancien chargé de mission diversité & handicap à la Direction
+        Générale de France Travail — Met 10 ans d'expertise RH, d'éducation spécialisée
+        et un parcours de résilience au service des organisations qui veulent construire
+        une inclusion réelle.
+      </p>
+      <div class="hero-tags" style="margin-bottom: 36px;">
+        <span class="hero-tag">Handicap invisible</span>
+        <span class="hero-tag">Inclusion</span>
+        <span class="hero-tag">Résilience</span>
+        <span class="hero-tag">LGBTQ+</span>
+      </div>
+      <div class="hero-actions">
+        <a href="#invite" class="btn btn-primary" aria-label="Aller à la section Inviter Mike">
+          Inviter Mike <span aria-hidden="true">→</span>
+        </a>
+        <a href="#about" class="btn btn-ghost">Découvrir son parcours</a>
+      </div>
+    </div>
+
+    <aside class="hero-portrait" aria-label="Portrait de Mike Meyer">
+      <img src="mike-meyer.jpg" alt="Portrait de Mike Meyer, regard direct, fond clair" class="hero-portrait-img" />
+      <div class="hero-stat-floating" aria-label="10 ans et plus d'expérience">
+        <span class="num">10<span style="font-size: 1rem;">+</span></span>
+        <div class="label">Années d'expérience</div>
+      </div>
+    </aside>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="eyebrow">Portrait</div>
+    <h2 class="section-title">Qui est <em>Mike Meyer</em> ?</h2>
+
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p class="lead">
+          Un profil unique — À la croisée de la théorie, de la pratique et de
+          l'incarnation.
+        </p>
+        <p>
+          Basé à Paris, Mike Meyer cumule plus de 10 ans d'expérience à la croisée
+          du travail social, des ressources humaines et du handicap. Jusqu'en
+          septembre 2025, il a été chargé de la diversité et du handicap à la
+          Direction Générale de <strong>France Travail</strong>.
+        </p>
+        <p>
+          Éducateur spécialisé de formation, reconverti dans les ressources humaines,
+          Mike incarne un parcours de résilience qui fait de lui un conférencier
+          <strong>authentique et impactant</strong>. Son témoignage nourri par
+          l'expertise métier et l'expérience vécue résonne aussi bien en entreprise
+          qu'en milieu académique.
+        </p>
+        <p>
+          Aujourd'hui, il développe son activité indépendante sous la marque
+          <strong>Mike Meyer</strong> (SASU) : conférences, séminaires,
+          interventions académiques et projet éditorial autobiographique.
+        </p>
+      </div>
+
+      <div class="reveal">
+      <img src="mike-meyer.jpg" alt="Mike Meyer" class="about-photo" />
+      <aside class="about-aside">
+        <h4>En bref</h4>
+        <div class="fact">
+          <div class="fact-label">Dernier poste</div>
+          <div class="fact-value">Chargé diversité & handicap — France Travail DG (2024 – sept. 2025)</div>
+        </div>
+        <div class="fact">
+          <div class="fact-label">Localisation</div>
+          <div class="fact-value">Paris, France</div>
+        </div>
+        <div class="fact">
+          <div class="fact-label">Formation</div>
+          <div class="fact-value">Mastère 2 RH — Spécialisation Diversité & Handicap</div>
+        </div>
+        <div class="fact">
+          <div class="fact-label">Certification</div>
+          <div class="fact-value">Référent Handicap (Mai 2025)</div>
+        </div>
+      </aside>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESILIENCE -->
+<section class="resilience" id="resilience">
+  <div class="container">
+    <div class="eyebrow">Parcours · Kintsugi</div>
+    <h2 class="section-title">Un parcours forgé par la <em>Résilience</em>.</h2>
+    <p class="section-intro">
+      À l'image du <em>Kintsugi</em> japonais — Cet art de réparer la céramique brisée
+      avec de l'or — Mike a transformé ses épreuves en valeur. Pas de misérabilisme :
+      une parole vraie, ancrée dans le vécu et les sciences humaines, qui ouvre
+      toujours une perspective de reconstruction.
+    </p>
+
+    <div class="resilience-grid">
+      <div class="res-card reveal">
+        <span class="res-num">01</span>
+        <h3>Une enfance difficile</h3>
+        <p>Marquée par l'adversité, elle est le point de départ d'un long travail de reconstruction personnelle et professionnelle.</p>
+      </div>
+      <div class="res-card reveal">
+        <span class="res-num">02</span>
+        <h3>Un État de Stress Post-Traumatique complexe</h3>
+        <p>Un diagnostic d'ESPT qui éclaire sa compréhension intime des mécanismes de la santé mentale au travail.</p>
+      </div>
+      <div class="res-card reveal">
+        <span class="res-num">03</span>
+        <h3>Un handicap physique</h3>
+        <p>Une confrontation directe avec les réalités du handicap invisible — celui que l'on ne voit pas, mais qui transforme tout.</p>
+      </div>
+    </div>
+
+    <div class="pull-quote reveal">
+      <div class="number">80%</div>
+      <p>« des situations de handicap sont invisibles. »</p>
+      <cite>— Association des Paralysés de France</cite>
+    </div>
+  </div>
+</section>
+
+<!-- BOOK -->
+<section class="book" id="book">
+  <div class="container">
+    <div class="book-grid">
+      <div class="book-visual reveal">
+        <div class="book-visual-top">Projet éditorial · Mike Meyer</div>
+        <div class="book-visual-title">
+          L'Orphelin de Paris
+          <em>De la brisure à la Résilience</em>
+        </div>
+        <div class="book-visual-bottom">À paraître</div>
+      </div>
+
+      <div class="reveal">
+        <div class="eyebrow">Son livre</div>
+        <h2 class="section-title"><em>L'Orphelin de Paris</em></h2>
+        <p style="font-family: var(--serif); font-size: 1.2rem; color: var(--gold); font-style: italic; margin-bottom: 24px; font-weight: 500;">De la brisure à la Résilience</p>
+        <p class="section-intro">
+          Mike travaille actuellement sur un ouvrage autobiographique retraçant son
+          processus de Résilience. Ce livre est le socle de ses interventions en tant que
+          conférencier.
+        </p>
+
+        <ul class="book-objectives">
+          <li><span class="num">01</span> Sensibiliser aux réalités des handicaps invisibles.</li>
+          <li><span class="num">02</span> Partager un parcours de reconstruction personnelle et professionnelle.</li>
+          <li><span class="num">03</span> Offrir un témoignage inspirant pour les personnes en situation de handicap et leurs proches.</li>
+          <li><span class="num">04</span> Nourrir le débat en entreprise sur l'inclusion réelle.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THEMES -->
+<section class="themes" id="themes">
+  <div class="container">
+    <div class="eyebrow">Thématiques de conférence</div>
+    <h2 class="section-title">Trois axes pour <em>transformer les regards</em>.</h2>
+    <p class="section-intro">
+      Chaque intervention croise expertise métier, pédagogie active et témoignage personnel
+      pour une prise de parole à la fois humaine, rigoureuse et opérationnelle.
+    </p>
+
+    <div class="themes-grid">
+      <article class="theme-card reveal">
+        <div class="theme-num">AXE 01</div>
+        <h3>Les handicaps invisibles</h3>
+        <p>
+          Comprendre ce que vivent 80 % des personnes en situation de handicap.
+          Déconstruire les préjugés. Créer les conditions d'une
+          <strong>sécurité psychologique</strong> au travail et agir concrètement,
+          avec des outils éprouvés.
+        </p>
+      </article>
+      <article class="theme-card reveal">
+        <div class="theme-num">AXE 02</div>
+        <h3>Diversité et Inclusion</h3>
+        <p>
+          Politiques d'inclusion, QVT, égalité femmes-hommes, droits LGBTQ+,
+          pair-aidance : comment passer d'une inclusion déclarative à une
+          <strong>inclusion réelle</strong>, inscrite dans les processus RH et
+          la culture d'entreprise.
+        </p>
+      </article>
+      <article class="theme-card reveal">
+        <div class="theme-num">AXE 03</div>
+        <h3>Parcours de résilience</h3>
+        <p>
+          Un témoignage puissant sur la <strong>transformation</strong> de la brisure
+          en force — nourri par les sciences humaines et l'expérience vécue.
+          Sans misérabilisme, toujours une perspective de reconstruction.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERTISE -->
+<section class="expertise" id="expertise">
+  <div class="container">
+    <div class="eyebrow">Expertise professionnelle</div>
+    <h2 class="section-title">Une expertise <em>Opérationnelle</em>,<br />ancrée dans le réel.</h2>
+
+    <div class="timeline reveal">
+      <div class="timeline-items">
+        <div class="timeline-item timeline-item--featured">
+          <div class="timeline-period">2024 – sept. 2025</div>
+          <div class="org">France Travail — Direction Générale</div>
+          <div class="role">Chargé de la diversité et du handicap · QVCT</div>
+          <ul class="missions-list">
+            <li>Pilotage du programme « Rôles Modèles » et du réseau de pair-aidance</li>
+            <li>Animation des accords internes handicap, QVT et égalité</li>
+            <li>Contribution à la DOETH · Analyse du baromètre interne</li>
+          </ul>
+        </div>
+        <div class="timeline-item">
+          <div class="org">Radio France</div>
+          <div class="role">Assistant chargé de projet handicap et diversité</div>
+        </div>
+        <div class="timeline-item">
+          <div class="org">Atalian Propreté</div>
+          <div class="role">Chargé des ressources humaines</div>
+        </div>
+        <div class="timeline-item">
+          <div class="org">IRTS Paris</div>
+          <div class="role">Chargé d'enseignement</div>
+        </div>
+        <div class="timeline-item">
+          <div class="org">Libres de Partir</div>
+          <div class="role">Responsable de séjours adaptés pour adultes handicapés</div>
+        </div>
+        <div class="timeline-item">
+          <div class="org">Fondation Léopold Bellan · Œuvre Falret · ANPAA</div>
+          <div class="role">Éducation spécialisée</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CREDENTIALS -->
+<section class="credentials">
+  <div class="container">
+    <div class="eyebrow">Formation & Certifications</div>
+    <h2 class="section-title">Un socle académique <em>exigeant</em>.</h2>
+
+    <div class="creds-grid">
+      <div class="cred reveal">
+        <div class="cred-dot" aria-hidden="true"></div>
+        <h4>Mastère 2</h4>
+        <p>Management des RH — Spécialisation Diversité & Handicap · ESGRH · 2025</p>
+      </div>
+      <div class="cred reveal">
+        <div class="cred-dot" aria-hidden="true"></div>
+        <h4>Master 1</h4>
+        <p>Management des Ressources Humaines · ISCG Paris · 2020</p>
+      </div>
+      <div class="cred reveal">
+        <div class="cred-dot" aria-hidden="true"></div>
+        <h4>DE Éducateur Spécialisé</h4>
+        <p>Diplôme d'État · IRTS Parmentier</p>
+      </div>
+      <div class="cred reveal">
+        <div class="cred-dot" aria-hidden="true"></div>
+        <h4>DE TISF</h4>
+        <p>Technicien de l'Intervention Sociale et Familiale</p>
+      </div>
+      <div class="cred reveal">
+        <div class="cred-dot" aria-hidden="true"></div>
+        <h4>Référent Handicap</h4>
+        <p>Certification professionnelle · Mai 2025</p>
+      </div>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-block reveal">
+        <h4>— Expertise métier</h4>
+        <p>Politique handicap, DOETH, QVT, Diversité et Inclusion, Droits LGBTQ+, Pair-aidance, Gestion de projet RH.</p>
+      </div>
+      <div class="skill-block reveal">
+        <h4>— Outils</h4>
+        <p>Microsoft Office (Word, Excel, PowerPoint, Outlook), ChatGPT, Claude, Gemini, Réseaux sociaux.</p>
+      </div>
+      <div class="skill-block reveal">
+        <h4>— Qualités humaines</h4>
+        <p>Écoute active, Expression orale, Leadership, Travail en équipe, Résilience.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ARTIST -->
+<section class="artist" id="artist">
+  <div class="container">
+    <div class="artist-header">
+      <div>
+        <div class="eyebrow">Dimension artistique</div>
+        <h2 class="section-title">L'artiste derrière le <em>professionnel</em>.</h2>
+      </div>
+      <p class="reveal">
+        Au-delà de son expertise RH, Mike cultive des passions artistiques qui nourrissent
+        sa créativité et enrichissent ses interventions — Apportant une profondeur et
+        une authenticité uniques à ses prises de parole.
+      </p>
+    </div>
+
+    <div class="artist-grid">
+      <div class="art-card reveal">
+        <div class="art-icon">&#xA7;</div>
+        <h3>Écriture</h3>
+        <p>Auteur en devenir — projet autobiographique en cours.</p>
+      </div>
+      <div class="art-card reveal">
+        <div class="art-icon">&#9836;</div>
+        <h3>Slam</h3>
+        <p>L'art de la parole engagée, scandée, habitée.</p>
+      </div>
+      <div class="art-card reveal">
+        <div class="art-icon">&#9833;</div>
+        <h3>Chant</h3>
+        <p>Une autre forme d'expression et de résilience.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section class="values" id="valeurs" aria-labelledby="valeurs-title">
+  <div class="container">
+    <div class="eyebrow">Valeurs fondamentales</div>
+    <h2 class="section-title" id="valeurs-title">Quatre piliers, une <em>cohérence</em>.</h2>
+    <p class="section-intro">
+      Ces valeurs structurent chaque intervention, chaque écrit, chaque accompagnement
+      et garantissent la profondeur comme l'accessibilité du propos.
+    </p>
+
+    <div class="values-grid">
+      <div class="value-card reveal">
+        <div class="value-roman">I.</div>
+        <h3>Résilience</h3>
+        <p>Transformer la brisure en force. L'or du Kintsugi comme métaphore d'un parcours.</p>
+      </div>
+      <div class="value-card reveal">
+        <div class="value-roman">II.</div>
+        <h3>Inclusion</h3>
+        <p>Une approche sans concession sur l'accessibilité et la diversité, jamais déclarative.</p>
+      </div>
+      <div class="value-card reveal">
+        <div class="value-roman">III.</div>
+        <h3>Vérité</h3>
+        <p>Une parole authentique, ancrée dans le vécu et les sciences humaines.</p>
+      </div>
+      <div class="value-card reveal">
+        <div class="value-roman">IV.</div>
+        <h3>Pédagogie</h3>
+        <p>Rendre les concepts complexes — trauma, RH, handicap — accessibles à tous.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ENGAGEMENTS -->
+<section class="engagements" id="engagements">
+  <div class="container">
+    <div class="eyebrow">Engagements & Valeurs</div>
+    <h2 class="section-title">Des convictions qui <em>passent à l'action</em>.</h2>
+
+    <div class="eng-grid">
+      <article class="eng-card reveal">
+        <h3>Mentorat bénévole</h3>
+        <p>Pendant un an, auprès d'un jeune en situation de handicap, pour transmettre, accompagner et ouvrir des possibles.</p>
+      </article>
+      <article class="eng-card reveal">
+        <h3>Droits LGBTQ+</h3>
+        <p>Engagé pour les droits LGBTQ+ et la diversité sous toutes ses formes — Convaincu qu'aucune inclusion n'est réelle si elle est partielle.</p>
+      </article>
+      <article class="eng-card reveal">
+        <h3>Témoignage personnel</h3>
+        <p>Le témoignage personnel est un levier puissant de transformation des mentalités en entreprise — C'est le cœur de sa démarche.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ANATOMY OF AN INTERVENTION -->
+<section class="anatomy" id="intervention" aria-labelledby="intervention-title">
+  <div class="container">
+    <div class="eyebrow">Anatomie d'une intervention</div>
+    <h2 class="section-title" id="intervention-title">La conférence signature, <em>1h30</em>.</h2>
+    <p class="section-intro">
+      Chaque prise de parole est préparée sur mesure, en amont d'un brief avec vos équipes.
+      Voici la structure type d'une conférence signature — ajustable en 45 min, demi-journée
+      ou journée.
+    </p>
+
+    <div style="margin-top: 60px;">
+      <span class="anatomy-signature">Format signature</span>
+      <h3 class="anatomy-lead">
+        Trois mouvements pour passer du <em>témoignage</em><br />
+        à l'<em>action</em>.
+      </h3>
+    </div>
+
+    <div class="anatomy-grid">
+      <ol class="timeline-intervention reveal" aria-label="Déroulé de l'intervention">
+        <li>
+          <div class="time">0 — 10 min · Ouverture</div>
+          <h4>Le cadre et la promesse</h4>
+          <p>Mise en confiance du public, rappel du cadre de sécurité psychologique, présentation du fil rouge : transformer la brisure en force.</p>
+        </li>
+        <li>
+          <div class="time">10 — 35 min · Mouvement I</div>
+          <h4>Le témoignage incarné</h4>
+          <p>Récit autobiographique du parcours de résilience — enfance, ESPT, handicap invisible — sans misérabilisme, toujours relié aux mécanismes universels des sciences humaines.</p>
+        </li>
+        <li>
+          <div class="time">35 — 65 min · Mouvement II</div>
+          <h4>L'expertise opérationnelle</h4>
+          <p>Pont entre vécu et entreprise : les 80 % de handicaps invisibles, la pair-aidance, la DOETH, la QVT. Outils concrets pour bâtir une <strong>inclusion systémique</strong>.</p>
+        </li>
+        <li>
+          <div class="time">65 — 80 min · Mouvement III</div>
+          <h4>L'appel à l'action</h4>
+          <p>Du témoignage à l'action : 3 leviers actionnables dès lundi matin, adaptés à la maturité inclusive de l'organisation. Clôture inspirante.</p>
+        </li>
+        <li>
+          <div class="time">80 — 90 min · Échange</div>
+          <h4>Questions et Réponses</h4>
+          <p>Dialogue ouvert avec le public — le moment où naissent les prises de conscience collectives les plus puissantes.</p>
+        </li>
+      </ol>
+
+      <aside class="promise-card reveal">
+        <h4>La promesse client</h4>
+        <h3>Une intervention qui <em>déclenche l'action</em>, pas seulement l'émotion.</h3>
+        <p style="color: rgba(245,245,245,0.75); font-size: 0.95rem; line-height: 1.7; font-weight: 300;">
+          Un témoignage authentique, relié à une expertise RH rigoureuse, qui laisse à
+          chaque participant des repères concrets pour agir.
+        </p>
+
+        <ul aria-label="Livrables inclus">
+          <li>Brief préalable avec la direction et/ou les équipes RH</li>
+          <li>Intervention sur mesure, adaptée au contexte de l'organisation</li>
+          <li>Support PDF synthétique remis aux participants</li>
+          <li>3 recommandations actionnables écrites après l'intervention</li>
+          <li>Disponibilité pour une session de Q&amp;R complémentaire à distance</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- INVITE -->
+<section class="invite" id="invite">
+  <div class="container">
+    <div class="eyebrow">Inviter Mike Meyer</div>
+    <h2 class="section-title">Formats <em>d'intervention</em>.</h2>
+    <p class="section-intro">
+      Mike adapte son intervention au contexte, à la taille et aux enjeux de chaque organisation.
+      Chaque prise de parole est préparée sur mesure, en dialogue avec les équipes qui l'accueillent.
+    </p>
+
+    <div class="formats-grid">
+      <div class="format reveal">
+        <div class="format-label">Format 01</div>
+        <h3>Conférence</h3>
+        <p>Témoignage et expertise — de 45 minutes à 1h30.</p>
+      </div>
+      <div class="format reveal">
+        <div class="format-label">Format 02</div>
+        <h3>Séminaire d'entreprise</h3>
+        <p>Sensibilisation handicap & diversité, formats demi-journée ou journée.</p>
+      </div>
+      <div class="format reveal">
+        <div class="format-label">Format 03</div>
+        <h3>Intervention académique</h3>
+        <p>Écoles, universités, centres de formation.</p>
+      </div>
+      <div class="format reveal">
+        <div class="format-label">Format 04</div>
+        <h3>Table ronde · Podcast</h3>
+        <p>Échanges sur le handicap invisible et la résilience.</p>
+      </div>
+    </div>
+
+    <div class="contact-box reveal">
+      <h3>Construisons votre intervention.</h3>
+      <p>
+        Pour discuter d'une conférence, d'un séminaire ou d'une collaboration éditoriale,
+        Mike vous répond sous 48h.
+      </p>
+      <div style="display: flex; gap: 16px; flex-wrap: wrap; justify-content: center;">
+        <a href="contact.html" class="btn btn-primary">
+          Envoyer une demande <span aria-hidden="true">→</span>
+        </a>
+        <a href="https://www.linkedin.com/in/mikemeyer75/" target="_blank" rel="noopener" class="btn btn-ghost">
+          LinkedIn
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL QUOTE -->
+<section class="final-quote">
+  <blockquote>
+    Transformer l'adversité en force,<br />
+    le silence en parole,<br />
+    l'invisible en <em>évidence</em>.
+  </blockquote>
+  <div class="signature">
+    <span class="name">Mike <em>Meyer</em></span>
+    <span class="title">Conférencier · Auteur · Expert Diversité & Handicap</span>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="logo-light.svg" alt="" class="footer-logo" aria-hidden="true" />
+      <span>Mike <em>Meyer</em></span>
+    </div>
+    <p>© 2026 · Mike Meyer Conseil · SASU · Paris<br /><span style="opacity:.7;">L'expertise au service de l'inclusion et de la résilience.</span></p>
+    <p><a href="https://www.linkedin.com/in/mikemeyer75/" target="_blank" rel="noopener" aria-label="Profil LinkedIn de Mike Meyer (nouvelle fenêtre)">LinkedIn →</a></p>
+  </div>
+</footer>
+
+<script>
+  // Subtle reveal on scroll
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+  document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+  // Nav shrink on scroll
+  const nav = document.querySelector('nav');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 40) {
+      nav.style.padding = '0';
+      nav.style.boxShadow = '0 1px 20px rgba(14, 31, 58, 0.06)';
+    } else {
+      nav.style.boxShadow = 'none';
+    }
+  });
+</script>
+
+</body>
+</html>

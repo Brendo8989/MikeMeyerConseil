@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Logo Mike Meyer — Monogramme MM Kintsugi">
+  <!-- Pas de fond (transparent) — conçu pour fond sombre -->
+  <!-- Cercle extérieur or (épais) -->
+  <circle cx="100" cy="100" r="92" fill="none" stroke="#C9A227" stroke-width="4.5"/>
+  <!-- Cercle intérieur or (fin) -->
+  <circle cx="100" cy="100" r="84" fill="none" stroke="#7A6020" stroke-width="1.5"/>
+  <!-- Initiales MM en blanc -->
+  <text x="100" y="133"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="90"
+        fill="white"
+        letter-spacing="-2">MM</text>
+  <!-- Veine kintsugi dorée (chemin principal) -->
+  <path d="M 103,22 L 97,81 L 94,105 L 97,158"
+        stroke="#C9A227" stroke-width="2.5" fill="none"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Branche supérieure gauche -->
+  <line x1="97" y1="81" x2="80" y2="66"
+        stroke="#C9A227" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Branche inférieure gauche -->
+  <line x1="94" y1="105" x2="74" y2="116"
+        stroke="#C9A227" stroke-width="2" stroke-linecap="round"/>
+</svg>
